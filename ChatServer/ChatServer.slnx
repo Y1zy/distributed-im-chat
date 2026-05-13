@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ChatServer.vcxproj" Id="43c06670-d78b-4048-82a6-03dda983d31c" />
+</Solution>

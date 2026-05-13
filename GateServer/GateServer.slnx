@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GateServer/GateServer.vcxproj" Id="5e30c5d1-f769-4cdb-82a2-5c67158793b8" />
+</Solution>
